@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sapido</title>
+<meta name="robots" content="noindex">
+<script>
+var p=location.pathname.toLowerCase();
+var t="/";
+if(p.indexOf("menu")>-1||p.indexOf("food")>-1) t="/#menu";
+else if(p.indexOf("wine")>-1||p.indexOf("vin")>-1) t="/#wine";
+else if(p.indexOf("go")>-1||p.indexOf("take")>-1) t="/#togo";
+location.replace(t);
+</script>
+<meta http-equiv="refresh" content="0; url=/">
+</head><body><a href="/">Sapido</a></body></html>
