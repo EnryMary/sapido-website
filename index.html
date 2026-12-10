@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sapido · Italian Restaurant, Pizza &amp; Wine · Fort Lauderdale</title>
+<meta name="description" content="Sapido – handmade Italian pasta, pizza and wine just off Las Olas Boulevard, Fort Lauderdale. 111 SE 8th Ave.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Inter:wght@400;500;600&family=Yellowtail&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wood-1:#3b2618; --wood-2:#2a1a10; --wood-3:#4a3020;
+  --iron:#1b1b1b; --iron-2:#2b2b2b; --steel:#8a8a86;
+  --amber:#e0a458; --amber-2:#f3c98b; --cream:#f4ece0; --muted:#c9b9a4;
+  --red:#a8322a;
+  --rose:#a57e74; --slate:#64798a; --mustard:#c79a46; --sage:#8b9a86; --navy:#14181d;
+  --maxw:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Inter,system-ui,sans-serif;color:var(--cream);line-height:1.6;
+  background-color:#3a3937;
+  /* matte resin / microcement (seamless texture blended onto the colour) */
+  background-image:url("img/resin.jpg");
+  background-size:900px 900px;
+  background-repeat:repeat;
+  background-blend-mode:soft-light;
+  padding-bottom:72px;
+}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ---------- top bar ---------- */
+header{
+  position:sticky;top:0;z-index:20;
+  background:linear-gradient(180deg,#141414,#1f1f1f);
+  border-bottom:3px solid #000;box-shadow:0 2px 0 #3a3a3a inset,0 6px 18px rgba(0,0,0,.5);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Oswald;font-weight:600;font-size:28px;letter-spacing:.18em;text-decoration:none;color:var(--cream)}
+.logo span{color:var(--amber)}
+.logo{display:inline-flex;align-items:center;gap:12px}
+.logo b{font-weight:600}
+.logo-mark{width:44px;height:44px}
+.wordmark{margin:0 0 22px}
+.wordmark img{display:block;width:clamp(260px,42vw,520px);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.7))}
+.hero-mark{width:120px;height:120px;display:block;margin-bottom:18px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+@media(max-width:820px){.wordmark{margin:0 0 22px}
+.wordmark img{display:block;width:clamp(260px,42vw,520px);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.7))}
+.hero-mark{width:88px;height:88px}}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{font-family:Oswald;text-transform:uppercase;letter-spacing:.14em;font-size:14px;text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--amber-2)}
+.btn{
+  display:inline-block;font-family:Oswald;text-transform:uppercase;letter-spacing:.14em;font-size:14px;
+  padding:12px 22px;text-decoration:none;border-radius:2px;cursor:pointer;border:0;
+}
+.btn-amber{background:var(--amber);color:#1a120b;box-shadow:0 0 0 1px #000,0 4px 0 #8a5a22}
+.btn-amber:hover{background:var(--amber-2)}
+.btn-ghost{border:1px solid var(--amber);color:var(--amber-2)}
+.btn-ghost:hover{background:rgba(224,164,88,.12)}
+.nav .btn{padding:9px 16px}
+@media(max-width:820px){.nav ul{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;border-bottom:6px solid #111}
+.hero .photo{position:absolute;inset:0;
+  background:
+   url("img/hero-bar.jpg") center/cover no-repeat, #24170e;
+}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,7,4,.88) 0%,rgba(10,7,4,.6) 55%,rgba(10,7,4,.35))}
+@media(max-width:820px){.hero .photo::after{background:linear-gradient(180deg,rgba(10,7,4,.55),rgba(10,7,4,.8))}}
+.bulbs{position:absolute;top:0;right:8%;display:flex;gap:48px;z-index:1}
+.bulb{width:2px;background:#111;position:relative}
+.bulb::after{content:"";position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);width:22px;height:30px;border-radius:50% 50% 45% 45%;
+  background:radial-gradient(circle at 50% 40%,#fff3d6,#f3c98b 40%,rgba(224,164,88,.6) 70%);box-shadow:0 0 30px 10px rgba(243,201,139,.45),0 0 90px 30px rgba(224,164,88,.18)}
+.bulb:nth-child(1){height:110px}.bulb:nth-child(2){height:170px}.bulb:nth-child(3){height:80px}
+@media(max-width:820px){.bulbs{right:4%;gap:30px}.bulb:nth-child(2){height:120px}}
+.hero .inner{position:relative;z-index:2;padding:80px 20px;width:100%}
+.kicker{font-family:Oswald;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);font-size:14px}
+.hero h1{font-family:Oswald;font-weight:600;font-size:clamp(56px,13vw,140px);line-height:.92;letter-spacing:.06em;margin:14px 0 6px}
+.hero .script{font-family:"Cormorant Garamond";font-style:italic;font-size:clamp(24px,4.4vw,38px);color:var(--amber-2)}
+.hero p.lead{max-width:520px;margin:18px 0 30px;color:var(--muted);font-size:17px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.ph-tag{position:absolute;right:16px;bottom:14px;z-index:2;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,236,224,.55);border:1px dashed rgba(244,236,224,.35);padding:4px 8px}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+.sec-title{text-align:center;margin-bottom:44px}
+.sec-title .kicker{display:block;margin-bottom:8px}
+.sec-title h2{font-family:Oswald;font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:clamp(30px,5vw,44px)}
+.rule{width:90px;height:4px;margin:16px auto 0;background:repeating-linear-gradient(90deg,var(--steel) 0 10px,transparent 10px 14px)}
+
+/* metal plate panel */
+.plate{
+  background:linear-gradient(180deg,rgba(28,28,28,.94),rgba(18,18,18,.94));
+  border:1px solid #000;box-shadow:inset 0 1px 0 #444,0 10px 30px rgba(0,0,0,.45);
+  position:relative;padding:34px;
+}
+.plate::before,.plate::after,.plate .rv1,.plate .rv2{content:"";position:absolute;width:9px;height:9px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#d8d8d4,#6b6b66 60%,#2a2a28);box-shadow:0 1px 1px #000}
+.plate::before{top:10px;left:10px}.plate::after{top:10px;right:10px}
+.plate .rv1{bottom:10px;left:10px}.plate .rv2{bottom:10px;right:10px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.about h3{font-family:"Cormorant Garamond";font-style:italic;font-size:34px;color:var(--amber-2);line-height:1.2;margin-bottom:14px}
+.about p{color:var(--muted);margin-bottom:14px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.badge{font-family:Oswald;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border:1px solid #555;color:var(--cream);background:#111}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+
+/* photo placeholders */
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#6b4a30,#2e1d12);border:6px solid #111;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;
+  font-family:Oswald;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:rgba(244,236,224,.6)}
+.about .ph{aspect-ratio:4/5}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px}
+.gallery{grid-auto-flow:dense}
+.gallery .big{grid-column:span 2;grid-row:span 2}
+.gallery .tall{grid-row:span 2}
+.gallery .wide{grid-column:span 2}
+@media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}}
+
+
+
+
+
+
+/* menu: one big poster per category */
+.menu-grid{display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:36px;align-items:start}
+.poster-col{position:sticky;top:84px}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs:empty{display:none}
+.thumbs button{flex:1;aspect-ratio:1/1;max-width:110px;padding:0;border:3px solid #000;background:#111;cursor:pointer;overflow:hidden;opacity:.6;transition:opacity .2s}
+.thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--amber)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.menu-poster{position:relative;border:6px solid #000;box-shadow:0 12px 30px rgba(0,0,0,.6);background:#111;aspect-ratio:4/5;overflow:hidden}
+.menu-poster img{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .35s ease}
+.menu-grid > *{min-width:0}
+.menu-grid .tabs{justify-content:flex-start}
+.menu-grid .menu-list{grid-template-columns:1fr}
+.wine-h{font-family:Oswald;color:var(--amber);letter-spacing:.16em;text-transform:uppercase;font-size:15px;margin:20px 0 0;padding-bottom:4px;border-bottom:1px solid #3d3d3d}
+.wine-h:first-child{margin-top:0}
+/* to go & catering */
+.offer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.offer .big{font-family:Bebas Neue,Oswald;font-size:clamp(44px,8vw,72px);line-height:.9;color:var(--amber)}
+.offer p{color:var(--cream);font-size:18px;max-width:560px}
+.offer p small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.togo{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.togo .plate{padding:0;display:flex;flex-direction:column}
+.togo .ph{aspect-ratio:4/3;border:0;border-bottom:6px solid #000;box-shadow:none}
+.togo .body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.togo h3{font-family:Oswald;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);font-size:20px;margin-bottom:8px}
+.togo p{color:var(--muted);margin-bottom:18px;flex:1}
+.togo .btn{align-self:flex-start}
+@media(max-width:900px){.togo{grid-template-columns:1fr}}
+@media(max-width:820px){.poster-col{position:relative;top:0}.menu-grid{grid-template-columns:1fr;gap:22px}.menu-poster{position:relative;top:0;aspect-ratio:1/1}.menu-poster img{object-position:center 20%}}
+
+/* light resin variants: darker headings outside the panels */
+body.light .sec-title h2{color:#2a2622}
+body.light .sec-title .kicker{color:#5a3a14}
+body.light .rule{background:repeating-linear-gradient(90deg,#6b655d 0 10px,transparent 10px 14px)}
+
+/* menu */
+.tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.tab{font-family:Oswald;text-transform:uppercase;letter-spacing:.12em;font-size:14px;padding:9px 14px;background:#141414;border:1px solid #000;color:var(--muted);cursor:pointer;box-shadow:inset 0 1px 0 #333}
+.tab.on{background:var(--amber);color:#1a120b}
+@media(max-width:600px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.tab{padding:10px 4px;font-size:13px;letter-spacing:.08em;text-align:center}}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px}
+@media(max-width:820px){.menu-list{grid-template-columns:1fr}}
+.dish{padding:14px 0;border-bottom:1px dashed #3d3d3d}
+.dish .top{display:flex;align-items:baseline;gap:10px}
+.dish .name{font-family:Oswald;font-weight:500;letter-spacing:.05em;font-size:18px}
+.dish .dots{flex:1;border-bottom:1px dotted #555;transform:translateY(-4px)}
+.dish .price{font-family:Oswald;color:var(--amber);font-size:18px}
+.dish .desc{color:var(--muted);font-size:14.5px;margin-top:2px}
+.menu-note{text-align:center;color:var(--muted);font-size:14px;margin-top:26px;font-style:italic}
+.menu-actions{text-align:center;margin-top:22px}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:820px){.visit{grid-template-columns:1fr}}
+.visit h3{font-family:Oswald;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);font-size:18px;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px dashed #3d3d3d}
+.hours td:last-child{text-align:right;font-family:Oswald;letter-spacing:.05em}
+.hours tr.closed td:last-child{color:#8f8f8f}
+.hours tr.today td{color:var(--amber-2)}
+.info p{margin-bottom:10px;color:var(--muted)}
+.info strong{color:var(--cream);font-weight:600}
+.info .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+/* footer */
+footer{background:#0f0f0f;border-top:6px solid #000;padding:44px 0 30px;text-align:center;color:#8f8f8f;font-size:14px}
+footer .logo{display:inline-block;margin-bottom:10px}
+footer .social{display:flex;gap:18px;justify-content:center;margin:14px 0}
+footer .social a{color:var(--muted);text-decoration:none;font-family:Oswald;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+footer .social a:hover{color:var(--amber)}
+
+/* mobile action bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:repeat(3,1fr);
+  background:#111;border-top:2px solid #000;box-shadow:0 -6px 18px rgba(0,0,0,.5);padding-bottom:env(safe-area-inset-bottom)}
+.mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:62px;text-decoration:none;
+  font-family:Oswald;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--cream);border-right:1px solid #222}
+.mbar a:last-child{border-right:0}
+.mbar a.main{background:var(--amber);color:#1a120b}
+.mbar svg{width:20px;height:20px}
+@media(max-width:820px){.mbar{display:grid}}
+@media(min-width:821px){body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><img src="img/logo-old-round.png" alt="" class="logo-mark"><b>SÀPID<span>O</span></b></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#wine">Wine</a></li>
+      <li><a href="#togo">To Go &amp; Catering</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-amber" href="tel:+19544888000" data-reserve>Reserve</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="photo"></div>
+    <div class="wrap inner">
+    <h1 class="wordmark"><img src="img/wordmark-new.png" alt="Sàpido – Fort Lauderdale, est. 2015 – Cucina italiana e pizza – Market &amp; Cafe"></h1>
+    <div class="script">Handmade Italian, just off Las Olas</div>
+    <p class="lead">Fresh pasta made every day, wood-warm atmosphere and Italian wines — a little corner of Italy in downtown Fort Lauderdale since 2015.</p>
+    <div class="cta">
+      <a class="btn btn-amber" href="tel:+19544888000" data-reserve>Book a table</a>
+      <a class="btn btn-ghost" href="#menu">See the menu</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div class="plate">
+      <i class="rv1"></i><i class="rv2"></i>
+      <div class="kicker">Our story</div>
+      <h3>From Romagna to Fort Lauderdale</h3>
+      <p>Sapido is a modern Italian eatery and café where everything starts from scratch: tagliatelle, ravioli, gnocchi and lasagna made by hand every day, sauces cooked slowly the way our grandmothers did.</p>
+      <p>Pair them with a glass from our Italian wine list, finish with a real espresso, and enjoy the cozy atmosphere and friendly staff — two blocks from Las Olas Boulevard.</p>
+      <div class="badges">
+        <span class="badge">Homemade pasta</span>
+        <span class="badge">Italian wines</span>
+        <span class="badge">Outdoor seating</span>
+        <span class="badge">Gluten-free options</span>
+        <span class="badge">Dog friendly</span>
+      </div>
+    </div>
+    <div class="ph"><img src="img/about-bulbs.jpg" alt="The Sapido bar with Edison bulbs" style="object-position:40% 50%"></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-title"><span class="kicker">Mangia bene</span><h2>Our Menu</h2><div class="rule"></div></div>
+    <div class="plate">
+      <i class="rv1"></i><i class="rv2"></i>
+      <div class="menu-grid">
+        <div class="poster-col">
+          <div class="menu-poster"><img id="menuPoster" src="img/bruschetta-pomodoro.jpg" alt=""></div>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+        <div>
+          <div class="tabs" id="tabs"></div>
+          <div class="menu-list" id="menuList"></div>
+        </div>
+      </div>
+      <p class="menu-note">Complimentary bread basket with pesto aioli. Ask your server about today's specials.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WINE & DRINKS -->
+<section id="wine">
+  <div class="wrap">
+    <div class="sec-title"><span class="kicker">Vino italiano</span><h2>Wine &amp; Drinks</h2><div class="rule"></div></div>
+    <div class="plate">
+      <i class="rv1"></i><i class="rv2"></i>
+      <div class="menu-grid">
+        <div class="poster-col">
+          <div class="menu-poster"><img id="wPoster" src="img/prosecco.jpg" alt=""></div>
+        </div>
+        <div>
+          <div class="tabs" id="wTabs"></div>
+          <div class="menu-list" id="wList"></div>
+        </div>
+      </div>
+      <p class="menu-note">An all-Italian wine list, from Piemonte to Sardegna. Ask your server about our signature wine of the week.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TO GO & CATERING -->
+<section id="togo">
+  <div class="wrap">
+    <div class="sec-title"><span class="kicker">Sapido at home</span><h2>To Go &amp; Catering</h2><div class="rule"></div></div>
+    <div class="plate offer">
+      <i class="rv1"></i><i class="rv2"></i>
+      <div class="big">10% OFF</div>
+      <p>Call the restaurant directly for your take-out or catering order and get 10% off.<small>Ordering by phone at (954) 488-8000.</small></p>
+      <a class="btn btn-amber" href="tel:+19544888000">Call to order</a>
+    </div>
+    <div class="togo">
+      <div class="plate">
+        <div class="ph"><img src="img/kitchen-line.jpg" alt="Pasta in the pans in our kitchen" loading="lazy" style="object-position:center 60%"></div>
+        <div class="body">
+          <h3>Take Out</h3>
+          <p>The same handmade pasta, pizza and salads you love in the dining room, ready to pick up and enjoy at home.</p>
+          <a class="btn btn-ghost" href="tel:+19544888000">Call for take-out</a>
+        </div>
+      </div>
+      <div class="plate">
+        <div class="ph"><img src="img/tagliere-prosecco.jpg" alt="Italian cured meats board with prosecco" loading="lazy"></div>
+        <div class="body">
+          <h3>Catering</h3>
+          <p>Office lunches, family gatherings and parties: trays of pasta, lasagna, salads and Italian boards for your guests.</p>
+          <a class="btn btn-ghost" href="tel:+19544888000">Call for catering</a>
+        </div>
+      </div>
+      <div class="plate">
+        <div class="ph"><img src="img/xmas-corner.jpg" alt="A cozy corner of Sapido" loading="lazy" style="object-position:center 45%"></div>
+        <div class="body">
+          <h3>Special Evenings</h3>
+          <p>Wine nights, holiday menus and private events at Sapido. Ask us what's coming up next.</p>
+          <a class="btn btn-amber" href="tel:+19544888000" data-events>Special evenings</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-title"><span class="kicker">Inside Sapido</span><h2>Gallery</h2><div class="rule"></div></div>
+    <div class="gallery">
+      <div class="ph big"><img src="img/tagliatelle.jpg" alt="Tagliatelle al ragù" loading="lazy"></div>
+      <div class="ph "><img src="img/pizza.jpg" alt="Pizza marinara" loading="lazy"></div>
+      <div class="ph "><img src="img/tagliere.jpg" alt="Tagliere misto" loading="lazy"></div>
+      <div class="ph"><img src="img/carbonara.jpg" alt="Spaghetti alla carbonara" loading="lazy"></div>
+      <div class="ph wide"><img src="img/storefront-wide.jpg" alt="Sapido on SE 8th Ave" loading="lazy"></div>
+      <div class="ph"><img src="img/wine-wall.jpg" alt="Italian wines" loading="lazy"></div>
+      <div class="ph"><img src="img/lasagna.jpg" alt="Lasagna alla bolognese" loading="lazy"></div>
+      <div class="ph "><img src="img/focaccia.jpg" alt="Homemade focaccia" loading="lazy"></div>
+      <div class="ph wide"><img src="img/counter-logo.jpg" alt="Our counter, built by us" loading="lazy"></div>
+      <div class="ph "><img src="img/jars.jpg" alt="Cantucci at the counter" loading="lazy"></div>
+      <div class="ph"><img src="img/sangria.jpg" alt="Sangria" loading="lazy"></div>
+      <div class="ph "><img src="img/salad.jpg" alt="Rucola salad with chicken" loading="lazy"></div>
+      <div class="ph "><img src="img/prosecco.jpg" alt="Prosecco & rosé" loading="lazy"></div>
+      <div class="ph wide"><img src="img/about-bar.jpg" alt="The espresso bar" loading="lazy"></div>
+      <div class="ph"><img src="img/bruschetta-polpette.jpg" alt="Bruschetta with Nonna's meatballs" loading="lazy"></div>
+      <div class="ph"><img src="img/ragu.jpg" alt="Ragù romagnolo, slow cooked" loading="lazy"></div>
+      <div class="ph"><img src="img/prosciutto.jpg" alt="Prosciutto and olives" loading="lazy"></div>
+      <div class="ph"><img src="img/salmon-salad.jpg" alt="Fresh salmon salad" loading="lazy"></div>
+      <div class="ph big"><img src="img/interior-wide.jpg" alt="The Sapido dining room" loading="lazy"></div>
+      <div class="ph"><img src="img/vongole.jpg" alt="Spaghetti alle vongole" loading="lazy"></div>
+      <div class="ph tall"><img src="img/bruschetta-salame.jpg" alt="Bruschetta with salame" loading="lazy"></div>
+      <div class="ph"><img src="img/burrata-caprese.jpg" alt="Our chicken parm all'italiana: pollo alla pizzaiola" loading="lazy"></div>
+      <div class="ph tall"><img src="img/sapido-wall.jpg" alt="Sàpido: full of flavor" loading="lazy"></div>
+      <div class="ph"><img src="img/carpaccio.jpg" alt="Carpaccio with arugula and parmesan" loading="lazy"></div>
+      <div class="ph tall"><img src="img/berkel-slicer.jpg" alt="Our flywheel slicer" loading="lazy"></div>
+      <div class="ph"><img src="img/salad-rucola-avocado.jpg" alt="Rucola salad with avocado" loading="lazy"></div>
+      <div class="ph tall"><img src="img/specials-counter.jpg" alt="The counter and today's specials" loading="lazy"></div>
+      <div class="ph tall"><img src="img/wine-wall-full.jpg" alt="Our Italian wine wall" loading="lazy"></div>
+      <div class="ph"><img src="img/salad-gorgonzola-pere.jpg" alt="Gorgonzola and pear salad" loading="lazy"></div>
+      <div class="ph tall"><img src="img/market-cart.jpg" alt="The Italian market cart" loading="lazy"></div>
+      <div class="ph tall"><img src="img/patio-sign.jpg" alt="Outdoor seating on SE 8th Ave" loading="lazy"></div>
+      <div class="ph tall"><img src="img/market-shelf.jpg" alt="Panettone, pandoro and Italian pantry" loading="lazy"></div>
+      <div class="ph tall"><img src="img/patio-palms.jpg" alt="Our patio under the palms" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-title"><span class="kicker">Come see us</span><h2>Hours &amp; Location</h2><div class="rule"></div></div>
+    <div class="visit">
+      <div class="plate">
+        <i class="rv1"></i><i class="rv2"></i>
+        <h3>Opening hours</h3>
+        <p style="color:var(--amber-2);font-family:Oswald;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px">Open 7 days · 4 – 10 pm</p>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>4:00 – 10:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>4:00 – 10:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>4:00 – 10:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>4:00 – 10:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>4:00 – 10:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>4:00 – 10:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>4:00 – 10:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="plate info">
+        <i class="rv1"></i><i class="rv2"></i>
+        <h3>Find us</h3>
+        <p><strong>Sapido Italian Restaurant</strong><br>111 SE 8th Ave<br>Fort Lauderdale, FL 33301</p>
+        <p>Ground floor of the Venezia Las Olas building, just north of Las Olas Boulevard. Street parking nearby.</p>
+        <p><strong>Phone:</strong> (954) 488-8000</p>
+        <div class="btns">
+          <a class="btn btn-amber" href="https://maps.app.goo.gl/uQAFdyZ7GAAPD6Xb6" target="_blank" rel="noopener">Directions</a>
+          <a class="btn btn-ghost" href="tel:+19544888000">Call us</a>
+          <a class="btn btn-ghost" href="tel:+19544888000" data-reserve>Reserve</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="img/logo-new-round.png" alt="" class="logo-mark" style="width:72px;height:72px"><b>SÀPID<span>O</span></b></a>
+    <div>Italian Restaurant · Pizza · Wine · Café</div>
+    <div class="social">
+      <a href="https://www.facebook.com/sapidoeatery/" target="_blank" rel="noopener">Facebook · Sapido Restaurant &amp; Cafe</a>
+      <a href="https://www.instagram.com/sapidorestaurant/" target="_blank" rel="noopener">Instagram @sapidorestaurant</a>
+    </div>
+    <div>111 SE 8th Ave, Fort Lauderdale, FL 33301 · (954) 488-8000</div>
+    <div style="margin-top:10px;font-size:12px">© <span id="yr"></span> Sapido. All rights reserved.</div>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a href="tel:+19544888000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="main" href="tel:+19544888000" data-reserve><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Reserve</a>
+  <a href="https://maps.app.goo.gl/uQAFdyZ7GAAPD6Xb6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</a>
+</nav>
+
+<script>
+// SevenRooms booking link: paste it here and every "Reserve" button uses it
+const RESERVE_URL = "";
+if (RESERVE_URL) document.querySelectorAll("[data-reserve]").forEach(a=>{a.href=RESERVE_URL;a.target="_blank";a.rel="noopener";});
+// Special evenings page/link: paste it here and the "Special evenings" button uses it
+const EVENTS_URL = "";
+if (EVENTS_URL) document.querySelectorAll("[data-events]").forEach(a=>{a.href=EVENTS_URL;});
+// Prices are kept below but hidden on the site. Set to true to show them again.
+const SHOW_PRICES = false;
+const MENU = {
+  "Antipasti":[
+    ["Nonna's Meatballs","Four beef meatballs slow-cooked in homemade tomato sauce, parmesan",18],
+    ["Burrata Caprese","Burrata over arugula, cherry tomatoes, basil, olive oil · add prosciutto di Parma +8",18],
+    ["Polpo con Patate","Octopus, potatoes, kalamata olives, celery, lemon dressing",22],
+    ["Bruschetta al Pomodoro","Three garlic toasts, cherry tomatoes, basil, olive oil",17],
+    ["Bruschetta Rustica Tricolore","Four garlic toasts with ragù romagnolo, basil pesto and parmigiano-gorgonzola cream",20],
+    ["Eggplant Parmigiana","Grilled eggplant, tomato sauce, mozzarella, basil, parmesan, oven baked",18]
+  ],
+  "Pasta":[
+    ["Spaghetti al Pomodoro","Handmade spaghetti, fresh tomato sauce, basil · add Nonna's meatballs +9",24],
+    ["Tagliatelle al Ragù","Traditional ragù romagnolo with beef and tomato",29],
+    ["Tagliatelle al Tartufo","Truffle cream sauce, parmesan",29],
+    ["Lasagna alla Bolognese","Beef ragù, béchamel, parmesan",32],
+    ["Ravioli Ricotta e Spinaci","Ricotta and spinach ravioli, homemade tomato sauce",29],
+    ["Ravioli ai Porcini","Porcini mushroom ravioli, butter, sage, parmesan",29],
+    ["Spaghetti alla Carbonara","Guanciale, egg, pecorino, black pepper",29],
+    ["Rigatoni all'Amatriciana","Guanciale, tomato sauce, pecorino romano",29],
+    ["Rigatoni alla Boscaiola","Sausage, ham and mushrooms in a creamy white sauce",30],
+    ["Gnocchi al Pesto","Potato gnocchi, traditional pesto, parmesan · add shrimp +9",27],
+    ["Spaghetti alle Vongole","Fresh clams, olive oil, garlic, parsley",36],
+    ["Ravioli di Aragosta","Lobster ravioli, white wine and olive oil, topped with shrimp",34]
+  ],
+  "Pizza":[
+    ["Margherita","Fresh mozzarella, tomato sauce, basil, olive oil",19],
+    ["Four Cheeses","Mozzarella, gorgonzola, pecorino, shaved parmesan, basil",24],
+    ["Meat Lovers","Salami, pepperoni, prosciutto cotto, meatballs",26],
+    ["Pepperoni","Mozzarella, tomato sauce, pepperoni",22],
+    ["Crudo e Rucola","Prosciutto di Parma, arugula · add burrata +8",25],
+    ["Capricciosa","Prosciutto cotto, artichokes, olives, mushrooms",25],
+    ["Ortolana","Cherry tomatoes, onions, olives, mushrooms, eggplant, zucchini",25],
+    ["Diavola","Spicy calabrese salami, olive oil",24],
+    ["Burrata","Ricotta and pesto base, cherry tomatoes, fresh burrata, basil",26]
+  ],
+  "Salads":[
+    ["Rucola","Arugula, avocado, cherry tomatoes, shaved parmesan, lemon dressing",17],
+    ["Mediterranea","Mixed greens, olives, red onion, cucumber, tomatoes, feta, balsamic",18],
+    ["Gorgonzola e Pere","Mixed greens, gorgonzola, pears, walnuts, mustard dressing",18],
+    ["Gamberi e Avocado","Shrimp, avocado, cherry tomatoes, cucumber, lemon dressing",19],
+    ["Caesar","Romaine, parmesan, croutons · add chicken +8 or shrimp +9",16],
+    ["Sapido","Mixed greens, almonds, strawberries, mozzarella, berry balsamic",17]
+  ],
+  "Entrées":[
+    ["Salmone al Limone","Pan-fried salmon, white wine, lemon, side salad",35],
+    ["Pollo alla Pizzaiola","Chicken breasts in marinara with fior di latte, oregano, basil",33],
+    ["Branzino al Cartoccio","Deboned sea bass baked in foil with olives, onion, potatoes, tomatoes",35],
+    ["Tagliere Misto (for 4)","Board of imported Italian cured meats and cheeses",44],
+    ["Tagliere Piccolo (for 2)","Smaller board of Italian meats and cheeses",32]
+  ],
+  "Desserts":[
+    ["Tiramisù","Mascarpone, espresso-soaked ladyfingers, cocoa",13],
+    ["Panna Cotta","With fresh berries · gluten free",13],
+    ["Torta al Cioccolato","Dark chocolate cake with almonds · gluten free",13],
+    ["Cheesecake all'Italiana","Ricotta cheesecake, salted caramel",13],
+    ["Panarea al Pistacchio","Sweet cream pastry with pistachio",15],
+    ["Profiteroles","Cream puffs with vanilla whipped cream",13]
+  ]
+};
+const tabs=document.getElementById('tabs'), list=document.getElementById('menuList');
+const MENU_BG={"Antipasti":"img/bruschetta-pomodoro.jpg","Pasta":"img/vongole.jpg","Pizza":"img/poster-dough.jpg","Salads":"img/poster-ingredients.jpg","Entrées":"img/menu-entrees-tagliere.jpg","Desserts":"img/poster-flour.jpg"};
+const MENU_EXTRA={};
+Object.values(MENU_BG).forEach(u=>{const i=new Image();i.src=u;});
+const poster=document.getElementById('menuPoster'), thumbs=document.getElementById('thumbs');
+function swap(u){if(poster.getAttribute('src')===u)return;poster.style.opacity=0;setTimeout(()=>{poster.src=u;poster.style.opacity=1;},250);[...thumbs.children].forEach(b=>b.classList.toggle('on',b.dataset.u===u));}
+function setThumbs(cat){const l=MENU_EXTRA[cat]||[];thumbs.innerHTML=l.map((u,i)=>`<button type="button" data-u="${u}" class="${i?'':'on'}" aria-label="Photo ${i+1}"><img src="${u}" alt="" loading="lazy"></button>`).join('');[...thumbs.children].forEach(b=>b.onclick=()=>swap(b.dataset.u));}
+function setBg(cat){if(poster.getAttribute('src')===MENU_BG[cat])return;poster.style.opacity=0;setTimeout(()=>{poster.src=MENU_BG[cat];poster.alt=cat;poster.style.opacity=1;},250);}
+function show(cat){
+  setBg(cat);setThumbs(cat);
+  [...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.c===cat));
+  list.innerHTML=MENU[cat].map(([n,d,p])=>`<div class="dish"><div class="top"><span class="name">${n}</span>${SHOW_PRICES?`<span class="dots"></span><span class="price">$${p}</span>`:''}</div><div class="desc">${d}</div></div>`).join('');
+}
+Object.keys(MENU).forEach(c=>{const b=document.createElement('button');b.className='tab';b.textContent=c;b.dataset.c=c;b.onclick=()=>show(c);tabs.appendChild(b);});
+show('Antipasti');
+
+const WINE = {
+  "By the Glass":[{h:"Red"},
+    ["Sangiovese","Gran Sasso"],["Chianti “Rigoletto”","Opera"],["Cabernet Sauvignon","Redentore"],["Montepulciano d'Abruzzo","Gran Sasso"],["Signature Wine","Special of the week"],
+    {h:"White"},
+    ["Pinot Grigio “Impero Collection”",""],["Chardonnay","Gran Sasso"],["Sauvignon Blanc","Redentore"],["Falanghina “Lava”","Beneventano"],
+    {h:"Sweet & Bubbles"},
+    ["Prosecco “Costaross”","Vinicola Serena"],["Moscato Oltrepò Pavese","Casteggio · sweet white"]],
+  "Red":[
+    ["Sangiovese · Gran Sasso","Emilia Romagna"],["Chianti “Rigoletto” · Opera","Toscana"],["Chianti Classico “Nabucco” · Opera","Toscana"],["Chianti Classico Riserva","Toscana"],
+    ["Supertuscan “Origo” · Trambusti","Toscana"],["Supertuscan “Pietranera” · Piaggia","Toscana"],["Rosso di Montalcino “Santa Giulia”","Toscana"],
+    ["Montepulciano · Gran Sasso","Abruzzo"],["Montepulciano “Alta Quota”","Abruzzo"],["Cabernet Sauvignon · Redentore","Veneto"],["Cabernet Sauvignon “Fuga” · Tagaro","Veneto"],
+    ["Pinot Nero “Impero Collection”","Lombardia"],["Ripasso Valpolicella Superiore · Tinazzi","Veneto"],["Nebbiolo Langhe · Bonfante & Chiarle","Piemonte"],
+    ["Barbera d'Asti · Bonfante & Chiarle","Piemonte"],["Negroamaro","Puglia"],["Primitivo di Manduria “Lu Rappaio”","Puglia"],["Cannonau “Saragat” · Atzei","Sardegna"]],
+  "White & Bubbles":[{h:"White"},
+    ["Pinot Grigio “Impero Collection”","Emilia Romagna"],["Chardonnay · Gran Sasso","Abruzzo"],["Falanghina “Lava” · Beneventano","Campania"],["Sauvignon Blanc · Redentore","Veneto"],
+    ["Riesling Alto Adige · H. Lun","Trentino Alto Adige"],["Vermentino di Gallura “Saragat”","Sardegna"],["Gavi di Gavi · Bonfante & Chiarle","Piemonte"],["Pinot Grigio “Lis Neris”","Trentino Alto Adige"],
+    {h:"Sparkling"},
+    ["Prosecco “Costaross” · Vinicola Serena",""],["Prosecco Pavana Rosé · Colesel",""],["Sangue di Giuda · Calatroni","Sweet red"],["Moscato Oltrepò Pavese · Casteggio","Sweet white"]],
+  "Our Selection":[
+    ["Brunello di Montalcino “Santa Giulia”","Toscana"],["Amarone della Valpolicella · La Sorte","Veneto"],["Amarone della Valpolicella · Villa Loren","Veneto"],
+    ["Barolo · Bonfante & Chiarle","Piemonte"],["Barolo Riserva “Margheria” · Boasso","Piemonte"],["Pinot Noir Riserva · H. Lun","Trentino Alto Adige"]],
+  "Cocktails & Beer":[{h:"Wine Cocktails"},
+    ["Aperol Spritz",""],["Sangria",""],["Mimosa",""],["Bellini",""],["Rosemary Rossini",""],["Spicy Mango Bellini",""],
+    {h:"Italian Beer"},
+    ["Peroni Blonde Ale",""],["Peroni Blonde Ale 0.0%","Alcohol free"],["Flea “Costanza” Blonde Ale","Craft"],["Flea “Jolanda” Black IPA","Craft"]],
+  "Coffee & More":[{h:"Coffee"},
+    ["Espresso",""],["Macchiato",""],["Americano",""],["Cappuccino",""],
+    {h:"Beverages"},
+    ["Hot Tea / Cold Tea",""],["Acqua Panna","Still water"],["San Pellegrino","Sparkling water"],["Soda",""]]
+};
+const WINE_BG={"By the Glass":"img/prosecco.jpg","Red":"img/wine-wall-full.jpg","White & Bubbles":"img/tagliere-prosecco.jpg","Our Selection":"img/wine-wall.jpg","Cocktails & Beer":"img/sangria.jpg","Coffee & More":"img/about-bulbs.jpg"};
+const wTabs=document.getElementById('wTabs'), wList=document.getElementById('wList'), wPoster=document.getElementById('wPoster');
+function showWine(cat){
+  const u=WINE_BG[cat]; if(wPoster.getAttribute('src')!==u){wPoster.style.opacity=0;setTimeout(()=>{wPoster.src=u;wPoster.alt=cat;wPoster.style.opacity=1;},250);}
+  [...wTabs.children].forEach(b=>b.classList.toggle('on',b.dataset.c===cat));
+  wList.innerHTML=WINE[cat].map(e=>e.h?`<div class="wine-h">${e.h}</div>`:`<div class="dish"><div class="top"><span class="name">${e[0]}</span></div>${e[1]?`<div class="desc">${e[1]}</div>`:''}</div>`).join('');
+}
+Object.keys(WINE).forEach(c=>{const b=document.createElement('button');b.className='tab';b.textContent=c;b.dataset.c=c;b.onclick=()=>showWine(c);wTabs.appendChild(b);});
+showWine('By the Glass');
+const d=new Date().getDay();const r=document.querySelector(`#hours tr[data-d="${d}"]`);if(r)r.classList.add('today');
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
